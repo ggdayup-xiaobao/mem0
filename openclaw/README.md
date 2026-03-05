@@ -36,6 +36,8 @@ All new parameters are optional and backward-compatible — existing configurati
 openclaw plugins install @mem0/openclaw-mem0
 ```
 
+**Note**: The plugin will automatically deploy SQLite native bindings during installation. This fixes "Could not locate the bindings file" errors that may occur after OpenClaw upgrades.
+
 ### Platform (Mem0 Cloud)
 
 Get an API key from [app.mem0.ai](https://app.mem0.ai), then add to your `openclaw.json`:
